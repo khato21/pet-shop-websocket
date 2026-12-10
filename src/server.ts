@@ -30,7 +30,7 @@ wss.on("connection", (socket: ExtendedWebSocket) => {
     JSON.stringify({
       type: "CONNECTED",
       message: "WebSocket connection established",
-    }),
+    })
   );
 
   socket.on("message", (rawMessage) => {
